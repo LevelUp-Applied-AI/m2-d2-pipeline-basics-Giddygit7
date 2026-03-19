@@ -18,6 +18,8 @@ def clean_column(series):
     Returns:
         pd.Series: The Series with NaN values replaced by the median.
     """
+    median = series.median()
+    return series.fillna(median)
     # TODO: Fill NaN values with series.median()
     # TODO: Return the cleaned Series
     pass
@@ -33,6 +35,6 @@ def compute_revenue(quantity, price):
     Returns:
         pd.Series: Element-wise product of quantity and price.
     """
+    return quantity * price
     # TODO: Multiply quantity and price element-wise
     # TODO: Return the result
-    pass
